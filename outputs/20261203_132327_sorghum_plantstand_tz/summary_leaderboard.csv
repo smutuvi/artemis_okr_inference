@@ -1,0 +1,2 @@
+task,model_label,provider,AP_50,AP_50_95,AP_75,AR_maxDets100,expected_objects,predicted_objects,matched_both,micro_precision_iou50,micro_recall_iou50
+sorghum_plantstand,DINOv3 ConvNeXt,Databricks Serverless GPU,0.3438563811993292,0.1398993417772563,0.0942213631710267,0.3397146254458977,1682,9979,1200,0.12025253031365868,0.713436385255648
